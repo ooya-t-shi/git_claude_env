@@ -37,7 +37,7 @@ if (cmd === "start") {
   pullRepo(projectDir, "project");
 } else if (cmd === "save") {
   const message = rest.join(" ") || `session update ${new Date().toISOString()}`;
-  saveRepo(CLAUDE_DIR, "~/.claude");
+  saveRepo(CLAUDE_DIR, "~/.claude", message);
   saveRepo(projectDir, "project", message);
 } else {
   console.log("usage: node dev-sync.mjs  [message]");

@@ -1,0 +1,8 @@
+{
+  "id": "5",
+  "subject": "3変数モデル用レポート(Rmd→HTML)を作成",
+  "description": "既存の4変数GTVP-VARセクション(MRF_replication.Rmd)と同じフォーマット(Plotly図・信用区間・NBER後退期陰影・claimbox/callout)でフィリップス曲線3変数版のRmdを作成しHTML化、04_outputにも配置",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

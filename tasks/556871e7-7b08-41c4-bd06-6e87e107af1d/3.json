@@ -1,0 +1,8 @@
+{
+  "id": "3",
+  "subject": "3変数GTVP-VAR(INF,GAP,IR)のRスクリプト作成",
+  "description": "02_mv_mrf.R を複製・改造し vars<-c(INF,GAP,IR) の共有森GTVP-VARを実装。設計行列(S_t)・M=1検証・long形式パネル出力まで元の構造を踏襲する",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

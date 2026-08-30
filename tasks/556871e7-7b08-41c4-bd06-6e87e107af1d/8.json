@@ -1,0 +1,8 @@
+{
+  "id": "8",
+  "subject": "月次3変数Phillips GTVP-VAR(INF,UR水準,IR)スクリプト新規作成",
+  "description": "03b_monthly_var.Rを土台に、月次FRED-MDでvars=c(INF,UR,IR)、URは失業率の水準(%)、INF=100dlogCPI、IR=dGS1。共有森GTVP-VAR・M=1検証(3式)・Phillipsスロープ(INF式のURラグ係数和、符号は負が期待)・long形式出力を1から実装",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

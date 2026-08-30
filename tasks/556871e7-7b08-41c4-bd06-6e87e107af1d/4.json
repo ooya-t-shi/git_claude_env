@@ -1,0 +1,8 @@
+{
+  "id": "4",
+  "subject": "3変数モデルを実行し推定結果を保存",
+  "description": "Rscriptで新スクリプトを実行し、01_tmp/mvmrf_results_3var.rds と 04_output/GTVP_long_quarterly_3var.RData を生成。実行ログとM=1検証相関を確認する",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "9",
+  "subject": "月次3変数モデルを実行し結果保存・検証確認",
+  "description": "実行しmvmrf_monthly_results_3var.rdsとGTVP_long_monthly_3var.RDataを生成。3式のM=1検証相関、Phillipsスロープの符号(負であること)、UR水準の高persistence影響を確認",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

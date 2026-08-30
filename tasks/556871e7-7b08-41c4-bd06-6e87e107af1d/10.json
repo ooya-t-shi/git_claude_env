@@ -1,0 +1,8 @@
+{
+  "id": "10",
+  "subject": "月次Phillipsモデルのレポート(Rmd→HTML)作成",
+  "description": "四変数版と同じフォーマットで月次3変数(INF,UR水準,IR)のRmdを新規作成しHTML化、04_outputに配置",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "1",
+  "subject": "プロジェクト一式を新フォルダに複製(ROOTパス更新)",
+  "description": "20260812プロジェクトの01_tmp/02_data/03_code/04_output/05_summaryを20260818プロジェクトへrsyncし、コピーしたR/Rmd内のROOT定数を新パスに書き換える",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

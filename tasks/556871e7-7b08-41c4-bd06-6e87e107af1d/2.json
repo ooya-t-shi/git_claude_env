@@ -1,0 +1,8 @@
+{
+  "id": "2",
+  "subject": "GDPギャップ用データ(CBO実質潜在GDP)を取得",
+  "description": "FREDからGDPPOT(実質潜在GDP,CBO)をCSVで取得し新プロジェクトの02_dataに保存。GDPC1(実績)とマージしログ差×100でギャップを構築する",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

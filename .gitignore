@@ -1,1 +1,19 @@
-ide/*.lock
+# 1. まずトップレベルをすべて除外
+/*
+
+# 2. 同期したいものだけ戻す
+!/.gitignore
+!/CLAUDE.md
+!/settings.json
+!/skills/
+!/agents/
+!/commands/
+!/rules/
+!/output-styles/
+!/tools/
+
+# 3. 許可したフォルダ内でも、危険なものは再除外
+**/.credentials.json
+**/.env
+**/*.pem
+**/*.key
